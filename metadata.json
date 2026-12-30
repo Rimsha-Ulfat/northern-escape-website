@@ -1,0 +1,6 @@
+{
+  "name": "Northern Escape",
+  "description": "Discover and book luxury mountain retreats, alpine lodges, and boutique hotels across Hunza, Skardu, Swat, and Naran Kaghan in Northern Pakistan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
